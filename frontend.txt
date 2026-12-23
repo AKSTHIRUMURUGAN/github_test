@@ -1,3 +1,4 @@
 HTML/DOM
 TYPESCRIPT
 CSS
+verified by dev team
