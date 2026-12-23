@@ -1,3 +1,9 @@
 Hi 
 I'm Learning Git Now!
 -verified
+The top 5 frontend framework 
+1 React
+2 Vue.js
+3 Angular
+4 Svelte
+5 Solid.js

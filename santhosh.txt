@@ -2,3 +2,19 @@ hi
 hello
 bye
 -verifeid
+node.js
+express.js
+django
+springboot
+kotlin
+
+You:
+. Grew from a student into a developer, building projects like EduManage and InternConnect Al.
+. Explored cybersecurity, hardware projects and Al.
+. Took on responsibilities in CSI and startup work.
+. Faced technical problems but kept finding solutions.
+. Started thinking seriously about your career and future.
+
+You didn't have everything figured out, but you kept exploring, experimenting and improving.
+
+2026 was the year you started becoming the person you wanted to be.
